@@ -14,7 +14,7 @@
 GROW-Bot is an autonoumous 6-axis robotic system designed for watering, weeding, harvesting, and tending crops in a garden bed. Grow-bot traverses a U-shaped, 16ft x 10ft garden bed on a belt-driven trrail system, with a fully articulating toolhead mounted on a turreted, cantilevered superstructure.
 
 ---
-> **49+ hours of development** | **18 devlogs** | Hack Club Stardance Hardware Project
+> **50+ hours of development** | **18 devlogs** | Hack Club Stardance Hardware Project
 
 > CAD: [**OnShape — Full Assembly**](https://cad.onshape.com/documents/390abd1fb5f3896f5522f133/w/4378e4e51b861d7af005b686/e/d9ffc3eff3a3ba5bd18e5954)
 
