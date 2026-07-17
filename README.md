@@ -21,36 +21,35 @@ GROW-Bot is an autonoumous 6-axis robotic system designed for watering, weeding,
 ---
 ## Mechanical Architecture
 ### Traversal System (X₁ Axis)
-- Belt-driven linear traversal along 1.5" aluminum rail tubes embedded in the garden bed structure, providing up to **120 inches** of travel
+- Belt-driven linear traversal along 1.5" aluminum rail tubes embedded in the garden bed structure, providing up to 120 inches of travel
 - Motor mount constructed from 1×1" 6061 aluminum box tube (1/8" wall) housing a stepper motor, drive pulley, and belt idlers
-- Belt offset-shifted for optimal motor clearance
 
 ### Main Gantry (Bogie Assembly)
-- Dual-bogie system using **12 custom 1" OD urethane rollers** on aluminum hubs, rotated **140° apart** for omnidirectional rail support and anti-rotation constraint
-- Bogies 3D-printed in **PA6-CF Nylon** for high specific stiffness
-- Main structural members: **60" of 6061 2×1" aluminum box tubing** + **32" of 1×1" aluminum box tubing**
+- Dual-bogie system using 12 custom 1" OD urethane rollers on aluminum hubs, rotated 140° apart for omnidirectional rail support.
+- Bogies 3D-printed in PA6-CF Nylon for high specific stiffness
+- Main structural members: 60" of 6061 2×1" aluminum box tubing + 32" of 1×1" aluminum box tubing
 - 8 internal crush blocks to prevent tube wall collapse at bolt locations
 - Total gantry mass: ~15 lbs
 
 ### Turret (N₁ Axis — Azimuth Rotation)
-- 180° azimuth rotation via **10 bearing stacks on shoulder screws** riding a CNC-machined aluminum azimuth gear ring
+- 180° azimuth rotation via 10 bearing stacks on shoulder screws riding a CNC-machined aluminum azimuth gear ring
 - Superstructure mounted to turret via 3/16"-wall 2×2" aluminum box tube with 1/4" through-bolts spanning both turret plates, braced with large aluminum gussets
 
 ### Cantilevered Superstructure
 - Primary boom: 72" 2×2" 6061 aluminum box tube, cantilevered over one side of the rotating base
-- Two 2×2" aluminum tubes form a triangular brace supporting the main beam — maximizes reach while minimizing crop interference
-- Designed for compatibility with plants up to **36" tall** (tomato, pepper, bean varieties)
+- Two 2×2" aluminum tubes form a triangular brace supporting the main beam
+- Designed for compatibility with plants up to 36" tall (tomato, pepper, bean varieties)
 - Lightened using FRC-style pocketing to reduce rotational inertia on the cantilevered axis
 
 ### Core-XY Gantry (Y₁ / Z₁ Axes)
 - Two-motor Core-XY motion system adapted from 3D printer architecture for the toolhead carriage
 - Continuous belt loop: co-spinning motors → lateral (Y) translation; counter-spinning motors → vertical (Z) translation
-- Carriage hub 3D-printed in **PA6-CF Nylon** with through-bolt bearing stacks for rigidity; bearings ride on 2×2" tube (lateral) and 1×1" tube (vertical)
+- Carriage hub 3D-printed in PA6-CF Nylon with through-bolt bearing stacks for rigidity; bearings ride on 2×2" tube (lateral) and 1×1" tube (vertical)
 - Belt termination and ratchet-based tensioning at the base of the 1×1" vertical rail tube
 - Gearbox: top motor drives far pulley via dead-axle gear on a through hex axle; bottom motor directly powers the near pulley axle
 
 ### Differential Wrist (N₂ / N₃ Axes — Pitch & Roll)
-- Two-stepper, chain-driven **differential bevel gearbox** for toolhead pitch and rotation
+- Two-stepper, chain-driven differential bevel gearbox for toolhead pitch and rotation
 - 1/2" hex axle mounts the large bevel gear and floats the main carriage assembly on bearings
 - Co-rotating motors → pitch; counter-rotating motors → roll/rotation
 - Bevel gears generated using GearLabs; V1 prototype was 3D-printed for mechanism validation
