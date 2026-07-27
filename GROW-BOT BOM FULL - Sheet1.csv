@@ -1,0 +1,63 @@
+Priority,Order,Quantity,Category,Status,Order date,Arrive by,Vendor,Purchase Link,Cost,Total,Notes
+P2,8 ft 4x4,5,Garden Bed,Not Approved,,,Home Depot,N/A,,,
+P2,8 ft 2x4,5,Garden Bed,Not Approved,,,Home Depot,N/A,,,
+P2,16 ft 2x4,10,Garden Bed,Not Approved,,,Home Depot,N/A,,,
+P2,12 ft 2x4,12,Garden Bed,Not Approved,,,Home Depot,N/A,,,
+P2,10 ft 2x4,5,Garden Bed,Not Approved,,,Home Depot,N/A,,,
+P2,"3.5"" Wood Screw",332,Garden Bed,Not Approved,,,Home Depot,N/A,,,
+P0,"132"" 6061 Aluminum 1x1 .125"" wall",1,Stock Material,Not Approved,,,,,,,
+P0,"12 ft 1.5"" OD 6061 Aluminum Tube Stock",2,Stock Material,Not Approved,,,,,,,
+P0,"6ft 6061 Aluminum 6061 1x2 .125"" walls",1,Stock Material,Not Approved,,,,,,,
+P0,"14 ft Aluminum 6061 2x2 .125"" wall",1,Stock Material,Not Approved,,,,,,,
+P0,"2x2 ft .125"" 6061 Aluminum stock",1,Stock Material,Not Approved,,,,,,,
+P0,"2x2 ft .188"" 6061 Aluminum Stock",1,Stock Material,Not Approved,,,,,,,
+P0,"42x16 in .25"" 6061 Aluminum Stock",1,Stock Material,Not Approved,,,,,,,
+P0,.5 kg PA6-CF 1.75mm 3D Printer Filement,3,Stock Material,Not Approved,,,PolyMaker,https://shop.polymaker.com/products/fiberon-pa6-cf20?variant=43596329287737,$39.99,$119.97,
+P1,HTD-5M-15mm HTD-5M PU Open Timing Belt 15mm Wide 5mm Pitch,4,COTS,Not Approved,,,Rubber Belts Online,https://rubberbeltsonline.com/products/htd-5m-15mm-htd-5m-pu-open-timing-belt-15mm-wide-5mm-pitch-for-cnc-step-motor-pu-htd5m15,$15.00,$60.00,
+P1,RobotDigg HTD5M Timing Belt Pitch 5mm Width 9mm Open Ended Synchronous Belt Pack of 10 Meters,1,COTS,Not Approved,,,Amazon,https://a.co/d/03bDwHSz,$49.50,$49.50,
+P1,"HTD 2600-5M Timing Belt Replacement 520 Teeth",1,COTS,Not Approved,,,VbeltOutlet,https://vbeltoutlet.com/product/htd-2600-5m-timing-belt-replacement/,$12.09,$12.09,
+P1,".500"" OD x .159"" ID Rounded Hex Stock (36"") (WCP-0914)",1,COTS,Not Approved,,,WCP,https://wcproducts.com/products/shaft-stock,$24.99,$24.99,
+P3,"#25 Chain Billet Sprockets",2,COTS,Not Approved,,,TheThriftyBot,https://www.thethriftybot.com/products/25-chain-billet-sprockets,$29.99,$59.98,
+P3,"12 Tooth Roller Chain Sprocket, 25 Chain, 5mm Bore",2,COTS,Not Approved,,,Amazon,https://a.co/d/00c35Eo1,$5.29,$10.58,
+P1,"13.75mm (1/2"" Rounded Hex) ID x 1.125"" OD x 0.313"" WD (Flanged Bearing) (WCP-0785)",14,COTS,Not Approved,,,WCP,https://wcproducts.com/products/ball-bearings,$2.99,$41.86,
+P2,"13.75mm (1/2"" Rounded Hex) ID x 0.875"" OD x 0.281"" WD (Flanged Bearing) (WCP-2057)",3,COTS,Not Approved,,,WCP,https://wcproducts.com/products/ball-bearings,$2.99,$8.97,
+P2,"45t Pocketed Steel Spur Gear (20 DP, 1/2"" Hex Bore) (WCP-0182)",1,COTS,Not Approved,,,WCP,https://wcproducts.com/collections/belts-chain-gears/products/steel-hex-bore-gears,$18.99,$18.99,
+P2,"10t Steel Spur Gear (10 DP, 1/2"" Hex Bore) (WCP-0750)",1,COTS,Not Approved,,,,https://wcproducts.com/products/10dp-gears,$9.99,$9.99,
+P2,25 Roller Chain 132 Link with 10 Master Links and Chain Breaker,1,COTS,Not Approved,,,Amazon,https://a.co/d/0cyrl3U1,$14.99,$14.99,
+P2,"0.250"" ID x 0.625"" OD x 0.196"" WD (Radial Bearing) (WCP-0041)",32,COTS,Not Approved,,,WCP,https://wcproducts.com/products/ball-bearings,$1.99,$63.68,
+P2,"0.250"" ID x 0.500"" OD x 0.188"" WD (Radial Bearing) (WCP-0775)",36,COTS,Not Approved,,,WCP,https://wcproducts.com/products/ball-bearings,$1.99,$71.64,
+P2,"0.250"" ID x 0.625"" OD x 0.196"" WD (Flanged Bearing) (WCP-0042)",8,COTS,Not Approved,,,WCP,https://wcproducts.com/products/ball-bearings,$1.99,$15.92,
+P2,"0.250"" ID x 0.500"" OD x 0.188"" WD (Flanged Bearing) (WCP-0072)",5,COTS,Not Approved,,,WCP,https://wcproducts.com/products/ball-bearings,$1.99,$9.95,
+P2,"0.250"" ID x 0.750"" OD x 0.282"" WD (Radial Bearing) (WCP-0212)+$1.99In Stock",20,COTS,Not Approved,,,WCP,https://wcproducts.com/products/ball-bearings,$1.99,$39.80,
+P3,SRC Tough-Cast 75D Black Polyurethane Casting Resin,1,COTS,Not Approved,,,Amazon,https://a.co/d/07okHmmM,$92.99,$92.99,
+P2,"WCP Ratchet Plate 1/2 Inch Hex for Friction Brake Systems",2,COTS,Not Approved,,,CTRE,https://store.ctr-electronics.com/products/ratchet-plate-1-2-hex?_pos=2&_psq=ratc&_psid=a74370ba6&_ss=e,$17.99,$35.98,
+P2,".031"" WD x 1/4"" ID x 3/8"" OD Steel Washer (20-Pack) (WCP-0198)",3,COTS,Not Approved,,,WCP,https://wcproducts.com/products/metal-washers,$6.99,$20.97,
+P2,".012"" WD x 1/4"" ID x 3/8"" OD Steel Washer (20-Pack) (WCP-0039)",1,COTS,Not Approved,,,WCP,https://wcproducts.com/products/metal-washers,$3.99,$3.99,
+P2,HTD 5M-24T Timing Pulley,1,COTS,Not Approved,,,Amazon,https://a.co/d/08FCYsdX,$18.52,$18.52,
+P2,18-8 Stainless Steel Shoulder Screw,10,COTS,Not Approved,,,McMaster-Carr,https://www.mcmaster.com/97832A155/,$2.09,$20.90,
+P2,18-8 Stainless Steel Button Head Hex-Drive Screw,1,COTS,Not Approved,,,McMaster-Carr,https://www.mcmaster.com/92949A265/,$10.28,$10.28,
+P2,18-8 Stainless Steel Button Head Hex-Drive Screw,1,COTS,Not Approved,,,McMaster-Carr,https://www.mcmaster.com/92949A271/,$8.61,$8.61,
+P2,Black-Oxide Alloy Steel Socket Head Screw,1,COTS,Not Approved,,,McMaster-Carr,https://www.mcmaster.com/90044A123/,$21.77,$21.77,
+P2,"Black-Oxide Alloy Steel Socket Head Screw",1,COTS,Not Approved,,,McMaster-Carr,https://www.mcmaster.com/90044A127/,$17.65,$17.65,
+P2,"Black-Oxide Alloy Steel Socket Head Screw",4,COTS,Not Approved,,,McMaster-Carr,https://www.mcmaster.com/91251A095/,$6.42,$25.68,
+P2,"Black-Oxide Alloy Steel Socket Head Screw",1,COTS,Not Approved,,,McMaster-Carr,https://www.mcmaster.com/91251A540/,$11.93,$11.93,
+P2,18-8 Stainless Steel Button Head Hex-Drive Screw,2,COTS,Not Approved,,,McMaster-Carr,https://www.mcmaster.com/92949A275/,$3.84,$7.68,
+P2,Low-Strength Steel Nylon-Insert Locknut,2,COTS,Not Approved,,,McMaster-Carr,https://www.mcmaster.com/90631A411/,$5.24,$10.48,
+P2,Low-Strength Steel Nylon-Insert Locknut,2,COTS,Not Approved,,,McMaster-Carr,https://www.mcmaster.com/90640A129/,$5.34,$10.68,
+P2,18-8 Stainless Steel Button Head Hex-Drive Screw,1,COTS,Not Approved,,,McMaster-Carr,https://www.mcmaster.com/92949A829/,$4.20,$4.20,
+P2,"Aluminum Blind Rivets with Aluminum Mandrel",3,COTS,Not Approved,,,McMaster-Carr,https://www.mcmaster.com/97447A055/,$9.68,$29.04,
+P2,"Black-Oxide Alloy Steel Socket Head Screw",3,COTS,Not Approved,,,McMaster-Carr,https://www.mcmaster.com/91251A361/,$12.89,$38.67,
+P2,"Black-Oxide Alloy Steel Socket Head Screw",3,COTS,Not Approved,,,McMaster-Carr,https://www.mcmaster.com/90044A316/,$7.68,$23.04,
+P2,"Black-Oxide Alloy Steel Socket Head Screw",2,COTS,Not Approved,,,McMaster-Carr,https://www.mcmaster.com/91251A357/,$11.95,$23.90,
+P2,Black-Oxide Alloy Steel Socket Head Screw,1,COTS,Not Approved,,,McMaster-Carr,https://www.mcmaster.com/91251A558/,$16.41,$16.41,
+P2,"Black-Oxide Alloy Steel Socket Head Screw",2,COTS,Not Approved,,,McMaster-Carr,https://www.mcmaster.com/91251A360/,$20.14,$40.28,
+P0,"Nema 23 Closed Loop Stepper Motor 3Nm(424.83oz.in) with Magnetic Encoder 1000PPR(4000CPR)",4,COTS,Not Approved,,,StepperOnline,https://www.omc-stepperonline.com/nema-23-closed-loop-stepper-motor-3nm-425oz-in-with-magnetic-encoder-1000ppr-4000cpr-23hs45-4204-me1k,$34.48,$137.92,
+P2,"Nema 23 Closed Loop Stepper Motor 3Nm(424.83oz.in) with Magnetic Encoder 1000PPR(4000CPR)",2,COTS,Not Approved,,,StepperOnline,https://www.omc-stepperonline.com/nema-17-bipolar-0-9deg-46ncm-65-1oz-in-2a-2-9v-42x42x48mm-4-wires-17hm19-2004s,$11.41,$22.82,
+P1,"Closed Loop Stepper Driver V4.1 0-8.0A 24-48VDC for Nema 17, 23, 24 Stepper Motor",4,COTS,Not Approved,,,StepperOnline,https://www.omc-stepperonline.com/closed-loop-stepper-driver-v4-1-0-8-0a-24-48vdc-for-nema-17-23-24-stepper-motor-cl57t-v41,$36.39,$145.56,
+P1,"Digital Stepper Drive 0.3-2.2A 12-50VDC for Nema 11, 14, 17 Stepper Motor",2,COTS,Not Approved,,,StepperOnline,https://www.omc-stepperonline.com/digital-stepper-drive-0-3-2-2a-12-50vdc-for-nema-11-14-17-stepper-motor-dm422t,$29.02,$58.04,
+P3,"Joinfworld Outdoor Electrical Box, 16x11x6 | Vented Junction Enclosure,Din Rail, Waterproof Clear Cover, WiFi Box with Fan, Dust Screen for Home,Router,Device",1,Misc,Not Approved,,,Amazon,https://a.co/d/0fKlUCmv,$59.99,$59.99,
+P2,Raspberry Pi 5,1,COTS,Delivered,,,N/A,https://www.raspberrypi.com/products/raspberry-pi-5/,,,(I have a 2gb already)
+P2,"Mean Well LRS-200-48 200W 48V 4.4A Switching Power Supply",1,COTS,Not Approved,,,Amazon,https://a.co/d/08Ymsz1r,$29.50,$29.50,
+P2,BIGTREETECH Octopus Pro V1.1 H723 32bit Control Board 550MHz,1,COTS,Not Approved,,,Amazon,https://a.co/d/0ht3K7Pu,$64.99,$64.99,
+P3,QWORK Cable Drag Chain Wire Carrier High Toughness Closed Plastic Chain 25mm x 77mm,4,COTS,Not Approved,,,Amazon,https://a.co/d/08lAFGeo,$20.97,$83.88,
+,,,,,,,,,$840.10,"$1,729.25",
