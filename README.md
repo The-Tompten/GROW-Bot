@@ -70,12 +70,6 @@ GROW-Bot is an autonoumous 6-axis robotic system designed for watering, weeding,
 
 ## CAD
 
-Full parametric OnShape assembly with switchable configurations for:
-- **Garden Bed** vs. **Greenhouse** superstructure
-- Ground plane visibility toggle
-- Crop/vegetation visibility toggle
-- Independent axis position control via OnShape configuration variables (X₁, Y₁, Z₁, N₁, N₂, N₃)
-
 | Sub-Assembly | Link |
 |---|---|
 | Full Robot Assembly | [OnShape](https://cad.onshape.com/documents/390abd1fb5f3896f5522f133/w/4378e4e51b861d7af005b686/e/d9ffc3eff3a3ba5bd18e5954) |
